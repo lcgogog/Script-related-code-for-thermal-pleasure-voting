@@ -1,0 +1,22 @@
+module,phase,label,duration_sec
+0.Preparation,Neutral (25 deg C)_30 min ,Neutral condition _ thermal pleasure rating,1200
+1(1).Constant,Warm(29 deg C)_10 min ,Hold a warm condition,600
+1(2).Constant,Neutral (25 deg C)_10 min ,Neutral condition _ thermal pleasure rating,600
+1(3).Constant,Hot (33 deg C)_10 min ,Hold a hotter condition,600
+1(4).Constant,Neutral (25 deg C)_10 min,Neutral condition _ thermal pleasure rating,600
+1(5).Constant,Hot (33 deg C)_10 min ,Hold a hotter condition,600
+1(6).Constant,Neutral (25 deg C)_10 min,Neutral condition _ thermal pleasure rating,600
+2(1).Short Pulse,Hot (33 deg C)_2 min,Hot stimulation followed by abrupt return to Neutral,120
+2(2).Short Pulse(H2),Neutral(25 deg C)_10 min,Keep Neutral for recovery,600
+2(3).Short Pulse(H2),Hot (33 deg C)_4 min,Hot stimulation followed by abrupt return to Neutral,240
+2(4).Short Pulse(H2),Neutral(25 deg C)_10 min,Keep Neutral for recovery,600
+3(1).Threshold(H4),Hot (33 deg C)_ 10 min,The threshold for triggering thermal pleasure,600
+3(2).Threshold(H4),31 deg C _ 10 min,Laboratory hall,600
+4(1).Periodic(H6),Hot (33 deg C)_5 min,Hot_Neutral (33 deg C_25 deg C),300
+4(2).Periodic(H6),Neutral (25 deg C)_5 min,Hot_Neutral (33 deg C_25 deg C),300
+4(3).Periodic(H6),Hot (33 deg C)_5 min,Hot_Neutral (33 deg C_25 deg C),300
+4(4).Periodic(H6),Neutral (25 deg C)_5 min,Hot_Neutral (33 deg C-25 deg C),300
+4(5).Periodic(H6),Hot (33 deg C)_5 min,Hot_Neutral (33 deg C_25 deg C),300
+4(6).Periodic(H6),Neutral (25 deg C)_5 min,Hot_Neutral (33 deg C_25 deg C),300
+5(1).Probe,Hot (33 deg C)_5 min,Press the spacebar to click the white dot on the screen,300
+5(2).Probe,Neutral (25 deg C)_5 min,Press the spacebar to click the white dot on the screen,300
